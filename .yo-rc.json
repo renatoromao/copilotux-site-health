@@ -1,0 +1,22 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "whichFolder": "subdir",
+    "solutionName": "copilot-site-health",
+    "environment": "spo",
+    "packageManager": "npm",
+    "skipFeatureDeployment": true,
+    "useGulp": false,
+    "componentType": "copilotComponent",
+    "template": "react",
+    "componentName": "SiteHealth",
+    "componentDescription": "Health check for the SharePoint sites you own: score, issues and guarded fixes.",
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "22.22.2",
+    "sdksVersions": {},
+    "version": "1.24.2",
+    "libraryName": "copilot-site-health",
+    "libraryId": "91ae578b-b80f-4741-bdd9-0bbde1d7b2ef",
+    "solutionShortDescription": "Copilot Site Health"
+  }
+}

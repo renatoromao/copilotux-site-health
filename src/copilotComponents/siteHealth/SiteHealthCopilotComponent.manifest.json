@@ -1,0 +1,26 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx/client-side-component-manifest.schema.json",
+  "id": "1c661b80-2294-4c37-b659-0663dedb13d1",
+  "alias": "CopilotSiteHealth",
+  "componentType": "CopilotComponent",
+  "copilotType": "Ux",
+  "version": "*",
+  "manifestVersion": 2,
+  "capabilities": {
+    "availableDisplayModes": [
+      "inline",
+      "fullscreen"
+    ]
+  },
+  "tools": [
+    {
+      "name": "CheckSiteHealth",
+      "description": {
+        "default": "Checks the health of SharePoint sites the user owns or follows, or of one named site: ownership, inactivity, storage, external (guest) sharing, stale content, large files and sensitivity labels. Shows a 0-100 score per site, the issues behind it and guarded actions to fix them. Call it for any request about the health, governance, sharing, ownership, storage, activity or cleanup of SharePoint sites."
+      },
+      "propertiesSchema": {
+        "id": "$../../../lib/copilotComponents/siteHealth/SiteHealthCopilotComponentProperties.js:default;"
+      }
+    }
+  ]
+}

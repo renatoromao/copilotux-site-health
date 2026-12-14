@@ -1,0 +1,9 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/copilot/plugin/v2.4/schema.json",
+  "schema_version": "v2.4",
+  "namespace": "siteHealth",
+  "name_for_human": "Copilot Site Health",
+  "description_for_human": "Health check for the SharePoint sites you own: score, issues and guarded fixes.",
+  "description_for_model": "Checks SharePoint sites the signed-in user owns or follows, or one named site, for ownership, inactivity, storage, external (guest) sharing, stale content, large files and missing sensitivity labels. Shows a score per site, the issues and guarded actions (add owner, stop sharing) that need the user's confirmation. Use it for any request about site health, governance, oversharing, owners, storage, activity or cleanup.",
+  "contact_email": "renato.romao@hotmail.com"
+}

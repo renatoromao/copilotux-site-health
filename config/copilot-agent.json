@@ -1,0 +1,16 @@
+{
+  "$schema": "../node_modules/@microsoft/spfx-heft-plugins/lib-commonjs/plugins/copilotAgentPlugin/copilot-agent.schema.json",
+  "agents": [
+    {
+      "name": {
+        "default": "Copilot Site Health"
+      },
+      "description": {
+        "default": "Health check for the SharePoint sites you own, inside Microsoft 365 Copilot: score, issues and guarded fixes."
+      },
+      "components": [
+        "1c661b80-2294-4c37-b659-0663dedb13d1"
+      ]
+    }
+  ]
+}

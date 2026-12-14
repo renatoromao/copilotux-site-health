@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="300" viewBox="0 0 880 300"><rect width="880" height="300" fill="#FAFAFC"/>
+<g transform="translate(24 24)"><image href="concept-a.svg" width="192" height="192"/></g>
+<g transform="translate(238 24)"><image href="concept-b.svg" width="192" height="192"/></g>
+<g transform="translate(452 24)"><image href="concept-c.svg" width="192" height="192"/></g>
+<g transform="translate(666 24)"><image href="concept-d.svg" width="192" height="192"/></g>
+<text x="120" y="250" text-anchor="middle" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="15" fill="#242424">A · Site + heartbeat (chosen)</text>
+<text x="334" y="250" text-anchor="middle" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="15" fill="#242424">B · Shield + pulse</text>
+<text x="548" y="250" text-anchor="middle" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="15" fill="#242424">C · Score ring</text>
+<text x="762" y="250" text-anchor="middle" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="15" fill="#242424">D · Site stack</text>
+</svg>

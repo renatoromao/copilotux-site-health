@@ -1,0 +1,37 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/teams/v1.29/MicrosoftTeams.schema.json",
+  "manifestVersion": "1.29",
+  "version": "1.26.12",
+  "id": "3a9c22bb-2d7c-468b-a14d-9a9adf7dc7a1",
+  "developer": {
+    "name": "Renato Romão",
+    "websiteUrl": "https://www.linkedin.com/in/renatoromao/",
+    "privacyUrl": "https://github.com/renatoromao/copilotux-site-health#privacy",
+    "termsOfUseUrl": "https://github.com/renatoromao/copilotux-site-health#license"
+  },
+  "icons": {
+    "color": "color.png",
+    "outline": "outline.png"
+  },
+  "name": {
+    "short": "Copilot Site Health",
+    "full": "Copilot Site Health"
+  },
+  "description": {
+    "short": "Health check for your SharePoint sites, inside Copilot.",
+    "full": "Scores the SharePoint sites you own or follow on ownership, inactivity, storage, guest sharing, stale content, large files and sensitivity labels, and lets you fix issues with an explicit confirmation. Uses your own permissions."
+  },
+  "accentColor": "#FFFFFF",
+  "copilotAgents": {
+    "declarativeAgents": [
+      {
+        "id": "siteHealthAgent",
+        "file": "declarativeAgent.json"
+      }
+    ]
+  },
+  "permissions": [
+    "identity"
+  ],
+  "validDomains": []
+}

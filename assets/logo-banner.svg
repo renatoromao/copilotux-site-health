@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="160" viewBox="0 0 640 160" role="img" aria-labelledby="title">
+  <title id="title">Copilot Site Health</title>
+  <defs><linearGradient id="tile" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#EEE9FF"/></linearGradient><linearGradient id="ribbon" gradientUnits="userSpaceOnUse" x1="36" y1="46" x2="156" y2="146"><stop offset="0" stop-color="#0FA8E0"/><stop offset="0.5" stop-color="#6B4CF5"/><stop offset="1" stop-color="#E2459F"/></linearGradient>
+    <linearGradient id="text" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1E5BD3"/>
+      <stop offset="0.6" stop-color="#7A5CFF"/>
+      <stop offset="1" stop-color="#E2459F"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(16 16) scale(0.6667)"><rect width="192" height="192" rx="44" fill="url(#tile)" stroke="#E4DEFA" stroke-width="2"/><rect x="34" y="50" width="124" height="104" rx="18" fill="#FFFFFF" stroke="url(#ribbon)" stroke-width="10"/><path d="M34 78 H158" stroke="url(#ribbon)" stroke-width="6"/><circle cx="52" cy="64" r="4" fill="#0FA8E0"/><circle cx="66" cy="64" r="4" fill="#6B4CF5"/><path d="M50 118 H72 L82 98 L96 138 L108 106 L116 118 H142" fill="none" stroke="url(#ribbon)" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><path d="M150 30 C152 43 156 47 169 49 C156 51 152 55 150 68 C148 55 144 51 131 49 C144 47 148 43 150 30 Z" fill="#6B4CF5"/></g>
+  <text x="164" y="74" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#1E5BD3" letter-spacing="3">COPILOT</text>
+  <text x="162" y="118" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="44" font-weight="700" fill="url(#text)">Site Health</text>
+</svg>

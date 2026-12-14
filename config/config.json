@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "copilot-site-health": {
+      "components": [
+        {
+          "entrypoint": "./lib/copilotComponents/siteHealth/SiteHealthCopilotComponent.js",
+          "manifest": "./src/copilotComponents/siteHealth/SiteHealthCopilotComponent.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "SiteHealthCopilotComponentStrings": "lib/copilotComponents/siteHealth/loc/{locale}.js"
+  }
+}

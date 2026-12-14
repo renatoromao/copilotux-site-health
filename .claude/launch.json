@@ -1,0 +1,6 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    { "name": "preview", "url": "http://localhost:4402", "port": 4402 }
+  ]
+}

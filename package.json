@@ -1,0 +1,70 @@
+{
+  "name": "copilot-site-health",
+  "version": "1.26.12",
+  "description": "Health check for the SharePoint sites you own, inside Microsoft 365 Copilot: score, issues and guarded fixes.",
+  "author": {
+    "name": "Renato Romão",
+    "email": "renato.romao@hotmail.com",
+    "url": "https://www.linkedin.com/in/renatoromao/"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/renatoromao/copilotux-site-health.git"
+  },
+  "homepage": "https://github.com/renatoromao/copilotux-site-health#readme",
+  "bugs": {
+    "url": "https://github.com/renatoromao/copilotux-site-health/issues"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=22.14.0 <23.0.0 || >=24.0.0 <25.0.0 || >=26.0.0 <27.0.0"
+  },
+  "scripts": {
+    "prebuild": "node scripts/bump-version.mjs",
+    "build": "heft test --clean --production && heft package-solution --production",
+    "clean": "heft clean",
+    "eject-webpack": "heft eject-webpack",
+    "start": "heft start --clean",
+    "test": "heft test --clean",
+    "preview": "node preview/build.mjs",
+    "screenshots": "node scripts/screenshots.mjs",
+    "version:bump": "node scripts/bump-version.mjs"
+  },
+  "dependencies": {
+    "@fluentui/react": "^8.106.4",
+    "@fluentui/react-components": "^9.70.0",
+    "@fluentui/react-icons": "2.0.314",
+    "@microsoft/sp-copilot-component": "1.24.2",
+    "@microsoft/sp-http": "1.24.2",
+    "@microsoft/sp-lodash-subset": "1.24.2",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "tslib": "2.3.1",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@microsoft/eslint-config-spfx": "1.24.2",
+    "@microsoft/eslint-plugin-spfx": "1.24.2",
+    "@microsoft/spfx-heft-plugins": "1.24.2",
+    "@microsoft/spfx-web-build-rig": "1.24.2",
+    "@rushstack/heft": "1.3.2",
+    "@types/jest": "30.0.0",
+    "@types/react": "18.2.79",
+    "@types/react-dom": "18.2.25",
+    "@types/webpack-env": "~1.15.2",
+    "css-loader": "~7.1.2",
+    "esbuild": "^0.25.12",
+    "eslint": "9.37.0",
+    "eslint-plugin-react-hooks": "5.2.0",
+    "typescript": "~5.8.0"
+  },
+  "overrides": {
+    "@rushstack/heft": "1.3.2",
+    "qs": ">=6.15.2",
+    "serialize-javascript": "^7.1.3",
+    "uuid": ">=11.1.1"
+  },
+  "resolutions": {
+    "@types/react": "18.2.79"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/copilot/declarative-agent/v1.8/schema.json",
+  "version": "v1.8",
+  "name": "Copilot Site Health",
+  "description": "Health check for the SharePoint sites you own: score, issues and guarded fixes.",
+  "instructions": "$[file('instruction.txt')]",
+  "conversation_starters": [
+    { "title": "My sites", "text": "How healthy are my sites?" },
+    { "title": "Guest sharing", "text": "Which of my sites are shared with guests?" },
+    { "title": "One site", "text": "What's wrong with the Marketing site?" },
+    { "title": "Owners", "text": "Show my sites without enough owners" }
+  ],
+  "actions": [
+    { "id": "siteHealthAction", "file": "ai-plugin.json" }
+  ]
+}

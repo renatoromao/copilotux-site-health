@@ -1,0 +1,61 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "copilot-site-health-client-side-solution",
+    "id": "91ae578b-b80f-4741-bdd9-0bbde1d7b2ef",
+    "version": "1.26.12.1",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "developer": {
+      "name": "Renato Romão",
+      "websiteUrl": "https://www.linkedin.com/in/renatoromao/",
+      "privacyUrl": "https://github.com/renatoromao/copilotux-site-health#privacy",
+      "termsOfUseUrl": "https://github.com/renatoromao/copilotux-site-health#license",
+      "mpnId": "Undefined-1.24.2"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "Copilot Site Health"
+      },
+      "longDescription": {
+        "default": "Health check for the SharePoint sites you own, inside Microsoft 365 Copilot: score, issues and guarded fixes."
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "copilot-site-health Feature",
+        "description": "The feature that activates elements of the copilot-site-health solution.",
+        "id": "2b24bd9a-849a-4c9b-a4f1-475c78e10d1d",
+        "version": "1.26.12.1"
+      }
+    ],
+    "webApiPermissionRequests": [
+      {
+        "resource": "Microsoft Graph",
+        "scope": "Sites.Read.All"
+      },
+      {
+        "resource": "Microsoft Graph",
+        "scope": "Files.Read.All"
+      },
+      {
+        "resource": "Microsoft Graph",
+        "scope": "GroupMember.Read.All"
+      },
+      {
+        "resource": "Microsoft Graph",
+        "scope": "Group.ReadWrite.All"
+      },
+      {
+        "resource": "Microsoft Graph",
+        "scope": "Files.ReadWrite.All"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/copilot-site-health.sppkg"
+  }
+}
